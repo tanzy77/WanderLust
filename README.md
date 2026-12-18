@@ -98,8 +98,6 @@ http://localhost:8080
 
 Make sure to configure your MongoDB Atlas, Mapbox, and Cloudinary credentials before running the application.
 
-**Important:** Never commit your `.env` file or expose your API credentials publicly.
-
 # Deployment
 
 The application is deployed using Render.
