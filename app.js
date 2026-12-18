@@ -35,9 +35,8 @@ main().then(() => {
   console.error("MongoDB connection failed:", err);
 });
 
-console.log("Atlas URL exists:", !!process.env.ATLASDB_URL);
-console.log("Atlas URL starts correctly:",
-    process.env.ATLASDB_URL?.startsWith("mongodb+srv://"));
+// console.log("MongoDB URL exists:", !!mongoUrl);
+// console.log("MongoDB URL starts correctly:", mongoUrl?.startsWith("mongodb+srv://"));
 
 async function main() {
   await mongoose.connect(dbUrl);
