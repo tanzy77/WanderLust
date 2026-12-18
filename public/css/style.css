@@ -34,6 +34,15 @@ body {
   padding: 0.5rem 3rem 0.5rem 3rem;
 }
 
+@media (max-width: 913.98px) {
+    .navbar-expand-custom .navbar-toggler {
+        display: block;
+    }
+
+    .navbar-expand-custom .navbar-collapse:not(.show) {
+        display: none;
+    }
+}
 /* footer */
 
 .f-info {
@@ -124,10 +133,23 @@ body {
 
 
 /* MAP */
-#map {
-  height: 400px;
-  width: 80vh;
+
+
+@media (max-width: 914px) {
+  #map {
+    height: 20rem;
+    width: 100%;
+  }
 }
+
+@media (min-width: 913.5px) {
+  #map {
+    height: 20rem;
+    width: 100%;
+    
+  }
+}
+
 
 /* NAV-2 */
 

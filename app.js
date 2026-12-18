@@ -37,6 +37,7 @@ main().then(() => {
 
 async function main() {
   await mongoose.connect(dbUrl);
+  console.log("Connected Database:", mongoose.connection.name);
 }
 
 app.engine("ejs", ejsMate);
